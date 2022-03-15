@@ -8,10 +8,10 @@ In order to export mods, you'll have to create a new mod profile
 
 ![image](https://user-images.githubusercontent.com/9334047/158476293-763b9b32-4148-47f0-9ce8-43d0a6269cf2.png)
 
-You'll have to fill in the right directories
+You'll have to fill in the mod directories
 
-![image](https://user-images.githubusercontent.com/9334047/158477242-f9b57774-5c22-47b3-a42c-073c75b08a6c.png)
+![image](https://user-images.githubusercontent.com/9334047/158478136-88b1b5fe-8d79-4e37-99a1-8968e68ae6fa.png)
 
 <b>Mod Asset Directory:</b> this is the mod directory. Everything from inside this directory will be exported to the mod package.
 
-<b>Mod Export Directory:</b> the directory where the mod will compile. You can export the mod to LoE's directoy
+<b>Mod Export Directory:</b> the directory where the mod will compile. You can export the mod directly to Legends of Ellaria's folder
