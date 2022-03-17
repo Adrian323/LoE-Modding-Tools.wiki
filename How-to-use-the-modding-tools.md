@@ -31,4 +31,38 @@ Anything you place inside the <b>Mod asset directory</> is exported to the mod f
 Legends of Ellaria connects to your mod by running a class derived from the <b>ModLogics_Base</b>. This class has virtual methods that you can use at specific stages of the game. You need to place this class into an <b>AutoLoad</b> folder.
 
 
+# ModLogics_Base methods
+
+<b>public virtual bool Init()</b>
+Is run once when the mod is loaded. Return true if the initialization was successful. If you return false, the mod will not be loaded. By default, the base class returns true
+
+<b>public string LoadConfig()</b>
+Loads the mod config file. Config files exists in <b>[Legends of Ellaria's folder]\ModsConfig\[Your Mod Name].cfg</b>. Returns an empty string if the file was not found.
+
+<b>Example:</b>
+,,, csharp
+    public override bool Init()
+    {
+        string configData = LoadConfig();
+
+        if (string.IsNullOrEmpty(configData) == false)
+        {
+            Config = JsonUtility.FromJson<MyModConfig>(configData);
+        }
+
+        return true;
+    }
+,,,
+
+<b>
+
+
+    public void SaveConfig(string saveData);
+
+    public virtual void OnIngameDayPassed();
+    public virtual void OnIngameHourPassed();
+    public virtual void OnLoadOrNewGame(string savedData);
+    public virtual string OnSaveGame();
+
+
 
