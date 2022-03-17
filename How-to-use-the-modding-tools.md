@@ -23,4 +23,4 @@ You'll have to fill in the mod directories
 Anything you place inside the <b>Mod asset directory</> is exported to the mod file.
 
 - Anything you place inside the folder <b>/Autoload</b> will be loaded automatically
-- Anything that isn't inside the <b>/Autoload</b> will not be loaded. You'll have to run 
+- Anything that isn't inside the <b>/Autoload</b> will <b>not</b> be loaded automatically.
