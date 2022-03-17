@@ -53,17 +53,44 @@ Loads the mod config file. Config files exists in <b>[Legends of Ellaria's folde
     }
 ```
 
-<b>public void SaveConfig(string saveData)</b>
+### public void SaveConfig(string saveData)
 Saves the mod config file. Config files exists in <b>[Legends of Ellaria's folder]\ModsConfig\[Your Mod Name].cfg</b>. Will completely override the file
 
-```
+<b>Example:</b>
+
+``` csharp
 SaveConfig(JsonUtility.ToJson(Config));
+```
 
+### public virtual void OnLoadOrNewGame(string savedData)
+Is run at the end of loading a new game or starting a new game. If the mod save file doesn't exists, <b>savedData</b> will be empty
+Mods are saved at <b>%APPDATA%\..\LocalLow\Larkon Studio\Legends of Ellaria\Saves_V_0_7_0</b> folder
 
-    public virtual void OnIngameDayPassed();
-    public virtual void OnIngameHourPassed();
-    public virtual void OnLoadOrNewGame(string savedData);
-    public virtual string OnSaveGame();
+<b>Example:</b>
+
+``` csharp
+    public override void OnLoadOrNewGame(string savedData)
+    {
+        MyIngameData = JsonUtility.FromJson<InGameData>(savedData);
+    }
+```
+
+### public virtual string OnSaveGame()
+Is run during the saving of the game. You can return null or an empty string to skip saving.
+
+``` csharp
+    public override string OnSaveGame()
+    {
+        return JsonUtility.ToJson(MyIngameData);
+    }
+```
+
+### public virtual void OnIngameDayPassed()
+Is run every in-game day, at exactly 18:00. This method is run right after the daily economic calculation, and is useful for implementing economical or quest related events.
+
+### public virtual void OnIngameHourPassed()
+Is run every in-game hour.
+
 
 
 
