@@ -23,4 +23,12 @@ You'll have to fill in the mod directories
 Anything you place inside the <b>Mod asset directory</> is exported to the mod file.
 
 - Anything you place inside the folder <b>/Autoload</b> will be loaded automatically
-- Anything that isn't inside the <b>/Autoload</b> will <b>not</b> be loaded automatically.
+- Anything that isn't inside the <b>/Autoload</b> will <b>NOT</b> be loaded automatically.
+- You need to place a prefab in the <b>AutoLoad</b> with a script derived from <b>ModLogics_Base</b>. This script will act as the mod manager.
+
+## the ModLogics_Base script
+
+Legends of Ellaria connects to your mod by running a class derived from the <b>ModLogics_Base</b>. This class has virtual methods that you can use at specific stages of the game. You need to place this class into an <b>AutoLoad</b> folder.
+
+
+
