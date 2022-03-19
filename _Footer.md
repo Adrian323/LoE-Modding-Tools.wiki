@@ -22,3 +22,5 @@ This tool exposes Legends of Ellaria's API through a Unity project. We're using 
 We included an example mod <b>More Money.umod</b>.
 
 You may create and test multiple mods by clicking on the <b>+</b> button on the <b>Mod Tools => Export Settings</b> menu
+
+### [How to use the modding tools](https://github.com/Adrian323/LoE-Modding-Tools/wiki/How-to-use-the-modding-tools)
