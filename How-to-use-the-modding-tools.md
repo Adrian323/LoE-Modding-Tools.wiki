@@ -30,6 +30,6 @@ Anything you place inside the <b>Mod asset directory<b/> is exported to the mod 
 
 Legends of Ellaria connects to your mod by running a class derived from the <b>ModLogics_Base</b>. This class has virtual methods that you can use at specific stages of the game. You need to place this class into an <b>AutoLoad</b> folder.
 
-For more information, [visit the main article.](https://github.com/Adrian323/LoE-Modding-Tools/wiki/The-ModLogics_Base-script)
+### For more information, [visit the main article.](https://github.com/Adrian323/LoE-Modding-Tools/wiki/The-ModLogics_Base-script)
 
 
