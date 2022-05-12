@@ -4,7 +4,7 @@ In order to upload your mods, you'll first have to log in to Steam.
 
 You may also need to agree to the Steam Workshop agreement.
 
-Also, you will need to export your mod through the **Mod tools => Build Mod** settings.
+Also, you will need to build your mod through the **Mod tools => Build Mod** settings. The tool uploads the latest built umod file every time you create / upload a mod
 
 ## Uploading / Updating your mods
 
