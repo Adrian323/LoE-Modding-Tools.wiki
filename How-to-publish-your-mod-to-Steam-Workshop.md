@@ -20,7 +20,7 @@ This will load the upload utility
 
 In order to create the mod on Steam Workshop, you'll need to press the "Create" button. 
 
-### If you have uploaded your mod to Steam Workshop You will see a valid Mod ID. 
+### If you have uploaded your mod to Steam Workshop - You will see a valid Mod ID. 
 
 In order to update the existing mod with the latest version, fill in a valid update notes, and then press the "Update" button
 
