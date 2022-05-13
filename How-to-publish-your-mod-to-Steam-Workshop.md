@@ -14,7 +14,7 @@ Click on **Mod Tools => Start Steam Workshop Manager**
 
 This will load the upload utility
 
-![image](https://user-images.githubusercontent.com/9334047/168162882-3196bb59-838c-4d8f-b8d9-88d13f62b467.png)
+![image](https://user-images.githubusercontent.com/9334047/168216898-a392ed41-d456-420a-8ab7-91d2dfcd15de.png)
 
 ### If you haven't uploaded your mod to Steam Workshop yet - The Mod ID will be set to 0. 
 
